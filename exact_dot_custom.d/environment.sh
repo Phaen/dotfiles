@@ -13,6 +13,7 @@ BIN_PATHS=(
   "$HOME/.rbenv/bin"
   "$HOME/.deno/bin"
   "$HOME/.local/share/mise/shims"
+  "$HOME/.local/share/nvim/mason/bin"
 )
 for bin_path in "${BIN_PATHS[@]}"; do
   if [ -d "$bin_path" ] && [[ ":$PATH:" != *":$bin_path:"* ]]; then
