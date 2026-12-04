@@ -19,3 +19,5 @@ tinkerwell
 .claude
 
 local.*
+
+**/.claude/settings.local.json
